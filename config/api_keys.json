@@ -1,0 +1,11 @@
+{
+    "os_system": "windows",
+    "local_only": false,
+    "gemini_api_key": "AQ.Ab8RN6L7SLkJdic7ASB5OQpqTv2b2IlpJ43i7NUh7FM5o72l8g",
+    "voice_name": "Kore",
+    "assistant_name": "Nova",
+    "user_name": "friend",
+    "ui_color": "#00b8ff",
+    "morning_brief_enabled": false,
+    "hud_style": "core"
+}
